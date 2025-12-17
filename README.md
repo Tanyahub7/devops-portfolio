@@ -15,3 +15,7 @@
 
 ## Contacts
 [Email](mailto:paskar.tetiana@chnu.edu.ua)
+
+
+## Test
+Перевірка роботи Pull Request Template.
